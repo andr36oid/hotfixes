@@ -6,7 +6,7 @@
       "name": "vold-easyroms-write",
       "file": "vold-easyroms-write.fix.zip",
       "title": "Saving to the games card",
-      "description": "let apps write saves to the games SD card under the default sdcardfs storage layer",
+      "description": "PLEASE INSTALL HOTFIXES AFTER FIRST SETUP HAS COMPLETED IN THE CONSOLE - let apps write saves to the games SD card under the default sdcardfs storage layer",
       "build": "v2026-10-24-release|eng.kenny.20261024.175043",
       "type": "bugfix",
       "size": 448158,
@@ -38,7 +38,7 @@
       "title": "USB keyboard & mouse",
       "description": "Adds a Keyboard & mouse USB preset that needs no image",
       "build": "v2026-10-24-release|eng.kenny.20261024.175043",
-      "type": "bugfix",
+      "type": "extra",
       "size": 3112007,
       "sha256": "e16284bfaf5dde9c6e02de12b40125b5bc35f68fdb8cfeb49d70b7ddbfda360c"
     },
@@ -58,7 +58,7 @@
       "title": "Enable universal hotfixes",
       "description": "Lets hotfixes marked to work on any build apply on this release. Install it once and universal hotfixes work here too, without being tied to one specific build. Safe to leave installed.",
       "build": "v2026-10-24-release|eng.kenny.20261024.175043",
-      "type": "bugfix",
+      "type": "extra",
       "size": 4072,
       "sha256": "85295911f086646656c7c9fc5aba5d696e6e4302cae97267c07cba1423bcfb20"
     }
