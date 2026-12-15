@@ -4,12 +4,16 @@ Small fixes you can drop onto an andr36oid card without reflashing it.
 
 Each hotfix is built for one specific release and checks that before doing anything, so on
 any other build it quietly does nothing and can't hurt the card. The release each one works
-with is listed next to it below. They're all for the **2026-10-24** release right now.
+with is listed next to it below.
 
 ## Hotfixes
 
 ### 2026-12-15 release
 None yet. Please report issues!
+
+### rc2 test build (2026-12-06)
+- **rc2 update bridge** - [rc2-update-bridge.fix.zip](https://github.com/andr36oid/hotfixes/raw/main/rc2-update-bridge.fix.zip)
+  Only for the rc2 test build. Its Updater refuses newer releases without this. Install it, restart the console twice, then the Updater installs the 2026-12-15 release with your games, saves and settings kept. rc3 doesn't need it.
 
 ### 2026-10-24 release
 - **Saving to the games card** - [vold-easyroms-write.fix.zip](https://github.com/andr36oid/hotfixes/raw/main/vold-easyroms-write.fix.zip)

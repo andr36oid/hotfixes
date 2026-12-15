@@ -3,6 +3,16 @@
   "base_url": "https://github.com/andr36oid/hotfixes/raw/main/",
   "hotfixes": [
     {
+      "name": "rc2-update-bridge",
+      "file": "rc2-update-bridge.fix.zip",
+      "title": "rc2 update bridge",
+      "description": "Only for the rc2 test build (2026-12-06). Lets its Updater install the 2026-12-15 release and later ones. Install it, restart the console twice, then update in the Updater.",
+      "build": "v2026-12-06-release|eng.kenny.20261206.031501",
+      "type": "bugfix",
+      "size": 1463605,
+      "sha256": "076aa854683128c9e0c68ec2b87e61b47a4bfbfbcaee47c37633fd6415386975"
+    },
+    {
       "name": "vold-easyroms-write",
       "file": "vold-easyroms-write.fix.zip",
       "title": "Saving to the games card",
