@@ -8,6 +8,9 @@ with is listed next to it below. They're all for the **2026-10-24** release righ
 
 ## Hotfixes
 
+### 2026-12-15 release
+None yet. Please report issues!
+
 ### 2026-10-24 release
 - **Saving to the games card** - [vold-easyroms-write.fix.zip](https://github.com/andr36oid/hotfixes/raw/main/vold-easyroms-write.fix.zip)
   Lets apps save to the SD card again (save states, and emulators that write next to their files). Fixes saving being blocked on the default storage setting.
